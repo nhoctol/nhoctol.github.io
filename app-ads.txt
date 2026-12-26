@@ -1,3 +1,1 @@
-# AdMob app-ads.txt for Viet LoTo
-# Replace pub-0000000000000000 with the live AdMob publisher ID and uncomment once AdMob is set up:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-6135031623020076, DIRECT, f08c47fec0942fa0
